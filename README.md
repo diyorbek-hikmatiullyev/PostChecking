@@ -7,7 +7,7 @@ A RESTful API developed with Laravel for user and post management.
 
 - PHP
 - Laravel
-- PostgreSQL / MySQL
+- PostgreSQL 
 - Laravel Sanctum
 - REST API
 - PHPUnit
